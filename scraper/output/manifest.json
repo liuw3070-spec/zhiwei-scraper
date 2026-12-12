@@ -21,18 +21,18 @@
         "宠物饮水机",
         "猫饮水机"
       ],
-      "latest_file": "Pet_Water_Fountain_20261211_085956.md",
-      "scraped_at": "2026-12-11T08:59:56Z",
+      "latest_file": "Pet_Water_Fountain_20261212_091656.md",
+      "scraped_at": "2026-12-12T09:16:56Z",
       "asin_count": 10,
       "market": "amazon.com",
       "bsr_node_id": "2975263011",
       "status": "ok",
       "history_files": [
+        "Pet_Water_Fountain_20261212_091656.md",
         "Pet_Water_Fountain_20261211_085956.md",
         "Pet_Water_Fountain_20261210_072900.md",
         "Pet_Water_Fountain_20261209_031546.md",
-        "Pet_Water_Fountain_20261208_055339.md",
-        "Pet_Water_Fountain_20261206_235923.md"
+        "Pet_Water_Fountain_20261208_055339.md"
       ]
     },
     "Robot Vacuum": {
@@ -77,6 +77,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-11T08:59:58Z",
+  "updated_at": "2026-12-12T09:16:58Z",
   "freshness_days": 7
 }
