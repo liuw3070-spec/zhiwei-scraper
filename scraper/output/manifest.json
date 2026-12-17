@@ -1,5 +1,26 @@
 {
   "categories": {
+    "Pet Water Fountain": {
+      "aliases": [
+        "Pet Water Dispenser",
+        "Cat Water Fountain",
+        "宠物饮水机",
+        "猫饮水机"
+      ],
+      "latest_file": "Pet_Water_Fountain_20261217_215311.md",
+      "scraped_at": "2026-12-17T21:53:11Z",
+      "asin_count": 10,
+      "market": "amazon.com",
+      "bsr_node_id": "2975263011",
+      "status": "ok",
+      "history_files": [
+        "Pet_Water_Fountain_20261217_215311.md",
+        "Pet_Water_Fountain_20261216_233916.md",
+        "Pet_Water_Fountain_20261216_081406.md",
+        "Pet_Water_Fountain_20261215_134925.md",
+        "Pet_Water_Fountain_20261214_073218.md"
+      ]
+    },
     "Wireless Earbuds": {
       "aliases": [],
       "latest_file": "Wireless_Earbuds_20260601_154420.md",
@@ -12,27 +33,6 @@
         "Wireless_Earbuds_20260601_154420.md",
         "Wireless_Earbuds_20260531_054752.md",
         "Wireless_Earbuds_20260531_052614.md"
-      ]
-    },
-    "Pet Water Fountain": {
-      "aliases": [
-        "Pet Water Dispenser",
-        "Cat Water Fountain",
-        "宠物饮水机",
-        "猫饮水机"
-      ],
-      "latest_file": "Pet_Water_Fountain_20261216_233916.md",
-      "scraped_at": "2026-12-16T23:39:16Z",
-      "asin_count": 10,
-      "market": "amazon.com",
-      "bsr_node_id": "2975263011",
-      "status": "ok",
-      "history_files": [
-        "Pet_Water_Fountain_20261216_233916.md",
-        "Pet_Water_Fountain_20261216_081406.md",
-        "Pet_Water_Fountain_20261215_134925.md",
-        "Pet_Water_Fountain_20261214_073218.md",
-        "Pet_Water_Fountain_20261213_071812.md"
       ]
     },
     "Robot Vacuum": {
@@ -77,6 +77,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-16T23:39:18Z",
+  "updated_at": "2026-12-17T21:53:13Z",
   "freshness_days": 7
 }
