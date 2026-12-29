@@ -7,18 +7,18 @@
         "宠物饮水机",
         "猫饮水机"
       ],
-      "latest_file": "Pet_Water_Fountain_20261227_215606.md",
-      "scraped_at": "2026-12-27T21:56:06Z",
+      "latest_file": "Pet_Water_Fountain_20261229_013803.md",
+      "scraped_at": "2026-12-29T01:38:03Z",
       "asin_count": 10,
       "market": "amazon.com",
       "bsr_node_id": "2975263011",
       "status": "ok",
       "history_files": [
+        "Pet_Water_Fountain_20261229_013803.md",
         "Pet_Water_Fountain_20261227_215606.md",
         "Pet_Water_Fountain_20261226_212716.md",
         "Pet_Water_Fountain_20261225_221701.md",
-        "Pet_Water_Fountain_20261224_223458.md",
-        "Pet_Water_Fountain_20261222_225323.md"
+        "Pet_Water_Fountain_20261224_223458.md"
       ]
     },
     "Wireless Earbuds": {
@@ -77,6 +77,6 @@
       ]
     }
   },
-  "updated_at": "2026-12-27T21:56:08Z",
+  "updated_at": "2026-12-29T01:38:05Z",
   "freshness_days": 7
 }
