@@ -7,18 +7,31 @@
         "宠物饮水机",
         "猫饮水机"
       ],
-      "latest_file": "Pet_Water_Fountain_20261231_231227.md",
-      "scraped_at": "2026-12-31T23:12:27Z",
+      "latest_file": "Pet_Water_Fountain_20270101_231539.md",
+      "scraped_at": "2027-01-01T23:15:39Z",
       "asin_count": 10,
       "market": "amazon.com",
       "bsr_node_id": "2975263011",
       "status": "ok",
       "history_files": [
+        "Pet_Water_Fountain_20270101_231539.md",
         "Pet_Water_Fountain_20261231_231227.md",
         "Pet_Water_Fountain_20261231_001253.md",
         "Pet_Water_Fountain_20261229_231308.md",
-        "Pet_Water_Fountain_20261229_013803.md",
-        "Pet_Water_Fountain_20261227_215606.md"
+        "Pet_Water_Fountain_20261229_013803.md"
+      ]
+    },
+    "Robot Vacuum": {
+      "aliases": [],
+      "latest_file": "Robot_Vacuum_20260601_162821.md",
+      "scraped_at": "2026-06-01T16:28:21Z",
+      "asin_count": 10,
+      "market": "amazon.com",
+      "bsr_node_id": "3743561",
+      "status": "ok",
+      "history_files": [
+        "Robot_Vacuum_20260601_162821.md",
+        "Robot_Vacuum_20260601_160034.md"
       ]
     },
     "Wireless Earbuds": {
@@ -35,17 +48,18 @@
         "Wireless_Earbuds_20260531_052614.md"
       ]
     },
-    "Robot Vacuum": {
+    "Yoga Mat": {
       "aliases": [],
-      "latest_file": "Robot_Vacuum_20260601_162821.md",
-      "scraped_at": "2026-06-01T16:28:21Z",
+      "latest_file": "Yoga_Mat_20260530_191352.md",
+      "scraped_at": "2026-05-30T19:13:52Z",
       "asin_count": 10,
       "market": "amazon.com",
-      "bsr_node_id": "3743561",
+      "bsr_node_id": "3422301",
       "status": "ok",
       "history_files": [
-        "Robot_Vacuum_20260601_162821.md",
-        "Robot_Vacuum_20260601_160034.md"
+        "Yoga_Mat_20260530_191352.md",
+        "Yoga_Mat_20260530_184320.md",
+        "Yoga_Mat_20260530_181720.md"
       ]
     },
     "Smart Watch": {
@@ -61,22 +75,8 @@
         "Smart_Watch_20260531_042310.md",
         "Smart_Watch_20260531_040138.md"
       ]
-    },
-    "Yoga Mat": {
-      "aliases": [],
-      "latest_file": "Yoga_Mat_20260530_191352.md",
-      "scraped_at": "2026-05-30T19:13:52Z",
-      "asin_count": 10,
-      "market": "amazon.com",
-      "bsr_node_id": "3422301",
-      "status": "ok",
-      "history_files": [
-        "Yoga_Mat_20260530_191352.md",
-        "Yoga_Mat_20260530_184320.md",
-        "Yoga_Mat_20260530_181720.md"
-      ]
     }
   },
-  "updated_at": "2026-12-31T23:12:29Z",
+  "updated_at": "2027-01-01T23:15:42Z",
   "freshness_days": 7
 }
